@@ -1,6 +1,6 @@
 # Home
 
-[home](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki)
+[背景介绍](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki)
 
 [功能介绍](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki/功能介绍)
 

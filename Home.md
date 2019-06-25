@@ -1,4 +1,4 @@
-## 2019.06.04-0.9.6
+## 2019.06.25-0.9.7
 
 ## iOS Code Differ Helper
 代码差异化助手(比手还快)
@@ -10,9 +10,9 @@
 ## 术语
 Mach-O文件
 ```
-Xcode编译iOS项目后生成的demo.app中的可执行文件
+Xcode编译iOS项目后生成的xxx.app中的可执行文件
 或者
-Xcode编译iOS项目后生成的demo.ipa中的可执行文件
+Xcode编译iOS项目后生成的xxx.ipa中的可执行文件
 macho或者MachO都指的是Mach-O文件
 ```
 

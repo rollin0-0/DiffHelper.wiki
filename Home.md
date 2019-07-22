@@ -1,5 +1,3 @@
-## 2019.06.25-0.9.7
-
 ## iOS Code Differ Helper
 iOS代码差异化助手(比手还快)
 

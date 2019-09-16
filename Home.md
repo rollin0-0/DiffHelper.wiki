@@ -1,10 +1,6 @@
 ## iOS Code Differ Helper
 iOS代码差异化助手(比手还快)
 
-## 前提
-
-该工具不会开源,介意勿下载
-
 ## 术语
 
 符号(symbol)

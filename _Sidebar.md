@@ -1,7 +1,7 @@
 # 导航
 
 
-[Home](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki)
+[关于](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki)
 
 [功能介绍](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki/功能介绍)
 

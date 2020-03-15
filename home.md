@@ -1,4 +1,4 @@
-## iOS Code Diff Helper
+## DiffHelper
 iOS代码差异助手(比手快多了)
 
 ## 术语

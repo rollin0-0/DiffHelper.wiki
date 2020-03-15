@@ -1,4 +1,4 @@
-## 检查系统Python版本是否为3.7.3
+## 检查系统 Python 版本是否为 3.7.3
 
 终端输入:
 > python3
@@ -13,5 +13,5 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 ## 安装Python 3.7.3
 
-点击安装工具目录下中包含的 **python-3.7.3-macosx10.9.pkg**
+点击安装工具文件夹下中包含的 **python-3.7.3-macosx10.9.pkg**
  即可

@@ -13,5 +13,6 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 ## 安装Python 3.7.3
 
-点击安装工具文件夹下中包含的 **python-3.7.3-macosx10.9.pkg**
- 即可
+[Python3.7.3下载地址](https://www.python.org/ftp/python/3.7.3/python-3.7.3-macosx10.9.pkg)
+
+点击安装即可

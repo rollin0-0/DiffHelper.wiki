@@ -15,4 +15,4 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 [Python3.7.3下载地址](https://www.python.org/ftp/python/3.7.3/python-3.7.3-macosx10.9.pkg)
 
-点击安装即可
+点击下载安装即可

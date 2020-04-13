@@ -13,6 +13,8 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 ## 安装Python 3.7.3
 
-[Python3.7.3下载地址](https://www.python.org/ftp/python/3.7.3/python-3.7.3-macosx10.9.pkg)
+[官方Python3.7.3下载地址](https://www.python.org/ftp/python/3.7.3/python-3.7.3-macosx10.9.pkg)
+
+[微云Python3.7.3下载地址](https://share.weiyun.com/5uONAKi)
 
 点击下载安装即可

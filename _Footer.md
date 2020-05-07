@@ -1,1 +1,0 @@
-[欢迎关注我的知乎专栏](https://www.zhihu.com/people/rowliny/activities)

@@ -18,3 +18,19 @@ Type "help", "copyright", "credits" or "license" for more information.
 [微云Python3.7.3下载地址](https://share.weiyun.com/5uONAKi)
 
 **下载安装即可**
+
+## 检查xcode-select安装
+
+终端输入:
+> xcode-select -p
+
+**如果返回类似以下信息，即为已经完成xcode-select设置**
+```
+/Applications/Xcode.app/Contents/Developer
+```
+
+否则：
+
+终端执行:
+> sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
+

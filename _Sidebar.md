@@ -10,6 +10,8 @@
 
 [Python环境安装](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki/Python环境安装)
 
+[配置文件详解-新](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki/配置文件详解-新)
+
 [配置文件详解](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki/配置文件详解)
 
 [使用说明](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki/使用说明)

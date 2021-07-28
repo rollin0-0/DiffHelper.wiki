@@ -1,6 +1,6 @@
 # 导航
 
-[信息收集说明](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki/信息收集说明)
+[网络请求说明](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki/网络请求说明)
 
 [home](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki)
 

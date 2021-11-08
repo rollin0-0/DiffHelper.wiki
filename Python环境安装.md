@@ -12,7 +12,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 ## 安装Python 3.10.0
 
-[官方Python3.10.0下载地址](https://www.python.org/ftp/python/3.7.3/python-3.7.3-macosx10.9.pkg)
+[官方Python3.10.0下载地址](https://www.python.org/downloads/release/python-3100/)
 
 [微云Python3.10.0下载地址](https://share.weiyun.com/58BXGrR8)
 

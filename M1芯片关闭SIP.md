@@ -20,3 +20,5 @@ csrutil disable
 
 ### 2.4 成功:
 ![success.png](https://i.loli.net/2021/11/29/xRQ3ps7NeX9OjwP.png)
+
+### 2.5 再次开机即可

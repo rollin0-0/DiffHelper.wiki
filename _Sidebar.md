@@ -8,9 +8,9 @@
 
 [功能介绍](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki/功能介绍)
 
-[Python环境安装](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki/M1芯片关闭SIP)
-
 [Python环境安装](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki/Python环境安装)
+
+[M1芯片关闭SIP](https://github.com/rowliny/iOSCodeDifferHelper/wiki/M1芯片关闭SIP)
 
 [配置文件详解](https://github.com/iOSCoderMaster/iOSCodeDifferHelper/wiki/配置文件详解)
 
